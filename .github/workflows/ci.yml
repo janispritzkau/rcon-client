@@ -18,7 +18,7 @@ jobs:
         node: [22, 24, 26]
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: ${{ matrix.node }}
           cache: npm
@@ -49,7 +49,7 @@ jobs:
           - { server: paper, version: latest, java: 25 }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: npm
@@ -70,7 +70,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: npm
@@ -94,7 +94,7 @@ jobs:
           - { name: HL2DM, app: 232370, game: hl2mp, map: dm_lockdown }
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 24
           cache: npm
